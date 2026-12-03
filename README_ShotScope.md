@@ -32,6 +32,7 @@ Early stage. Be aware of what is and is not here:
 | `EDA/all_matches/` | EDA output for ShuttleSet: 7 charts and 12 tables. Running `EDA/eda_all.py` also writes `eda_report.md` (the findings in words), which is not committed |
 | `EDA/test_set/` | Outcome-blind description of the ShuttleSet22 test set |
 | `EDA/test_eda.py` | Checks on the EDA tables, including that the test-set EDA contains no outcomes |
+| `modeling/` | Prototype model experiments on the training data only: `features.py` (feature sets M0, M1, M2), `compare_landing_features.py` (how much the landing-point features add), `test_modeling.py`, and `results/` |
 | `Shot Influence/` | Code from the Shot Influence papers (MIT license). Not run yet |
 | `cleaning/clean_shuttleset.py` | Cleans ShuttleSet and ShuttleSet22 into analysis-ready tables, kept separate |
 | `cleaning/build_player_attributes.py` | Builds the player height / handedness / birth-year tables with their sources |

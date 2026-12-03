@@ -61,7 +61,7 @@ Raw court units (`*_court_x`, `*_court_y`) are kept for tracing. The metre colum
 | Metre columns | What they locate |
 |---|---|
 | `hit_x_m`, `hit_y_m` | Where the shuttle was hit (the shooter's contact point) |
-| `land_x_m`, `land_y_m` | Where the stroke landed |
+| `land_x_m`, `land_y_m` | Where the stroke landed. **For a stroke that the opponent returned, this is where the opponent met the shuttle, not where it would have landed**: it equals the next stroke's hit point to within 0.25 m for 100% of 3,328 returned smash-type strokes. For a smash that won directly it is the floor point. So anything measured to the landing point (landing zone, the opponent's distance to it, offsets from the opponent) partly records the outcome |
 | `shooter_x_m`, `shooter_y_m` | Shooter's position when hitting |
 | `opp_x_m`, `opp_y_m` | Opponent's position at that moment |
 | `rotated` | 1 if this stroke was rotated 180° |

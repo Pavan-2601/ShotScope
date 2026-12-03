@@ -100,7 +100,9 @@ Table: `counts_per_player.csv`.
 
 **What to be careful about:** S2 leaves out shooter errors, so "100%" in a rear corner means "of the few that were either won or returned", not "of all smashes aimed there". Rates for different zones are not comparable unless you also look at the error rate.
 
-**Why it matters:** landing zone alone already explains a lot. The reach features (`d`, time) only count as a finding if they add something beyond this.
+**An important caveat found afterwards:** in this dataset the "landing" point of a smash that was **returned** is where the opponent met the shuttle (it equals the next stroke's hit point to within 0.25 m in all 3,328 returned smash-type strokes), while for a smash that won directly it is the floor point. So the zone-based rates above partly reflect where opponents stood and reached. For example, the centre lane (zone 8) wins directly only 7% partly because opponents stand and return there. Read this chart as "how smashes ended, by where the shuttle was last recorded", not as a clean effect of aiming at a zone.
+
+**Why it matters:** landing zone alone already explains a lot, but part of that is outcome information. The reach features (`d`, time) only count as a finding if they add something beyond this, and they should be built without the landing point as an endpoint where possible.
 
 Table: `outcome_rates_by_zone.csv`.
 
