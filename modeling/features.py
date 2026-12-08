@@ -1,4 +1,5 @@
-"""Prototype feature builder for the modelling experiments. TRAINING DATA ONLY (ShuttleSet, data/clean/).
+"""Feature builder for the modelling experiments. Experiments use the training data only (ShuttleSet, data/clean/);
+the held-out ShuttleSet22 data (dataset='test') is read only by evaluate_test.py.
 
 The three feature sets differ in how much of the landing point they use, because for a smash that the opponent returned the
 recorded "landing" point is where the opponent met the shuttle (it equals the next stroke's hit point), so landing-point
@@ -52,12 +53,20 @@ def columns_of(set_name):
     return num, cat
 
 
-def build_frame():
-    """One row per smash-type stroke of the training data, with every prototype feature."""
+DATASETS = {'train': ('clean', 'player_attributes.csv'),                       # ShuttleSet
+            'test': ('clean_shuttleset22', 'player_attributes_shuttleset22.csv')}  # ShuttleSet22: only for the final, one-shot evaluation
+
+
+def build_frame(dataset='train'):
+    """One row per smash-type stroke, with every prototype feature. Default: the training data (ShuttleSet).
+
+    dataset='test' reads the held-out ShuttleSet22 data and must only be used by evaluate_test.py.
+    """
+    folder, attributes = DATASETS[dataset]
     data = REPO / 'data'
-    sm = pd.read_csv(data / 'clean' / 'smashes_clean.csv')
-    st = pd.read_csv(data / 'clean' / 'strokes_clean.csv')
-    att = pd.read_csv(data / 'external' / 'player_attributes.csv').set_index('player_name')
+    sm = pd.read_csv(data / folder / 'smashes_clean.csv')
+    st = pd.read_csv(data / folder / 'strokes_clean.csv')
+    att = pd.read_csv(data / 'external' / attributes).set_index('player_name')
     d = E.add_reach(sm, V_MED).merge(E.add_context(st), on=['rally_id', 'ball_round'], how='left')
     H = d[['hit_x_m', 'hit_y_m']].to_numpy(float)
     L = d[['land_x_m', 'land_y_m']].to_numpy(float)

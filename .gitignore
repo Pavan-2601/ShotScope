@@ -17,3 +17,12 @@ team22.pdf
 data/
 EDA/all_matches/eda_report.md
 EDA/test_set/
+
+# test-set run: keep stroke-level predictions and the pickled model out of the repo
+modeling/results/test_smoke/
+modeling/results/test/test_predictions.csv
+modeling/models/*.joblib
+
+# files that embed stroke-level ShuttleSet22 rows: check the dataset licence before adding them
+modeling/shotscope_d3_test.ipynb
+modeling/results/shotscope_d3_test.html

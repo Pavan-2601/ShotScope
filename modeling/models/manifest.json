@@ -1,0 +1,72 @@
+{
+  "created": "2026-12-07 18:54:55",
+  "target": "S2_won_directly",
+  "feature_set": "M1 main (+ direction and d)",
+  "numeric_features": [
+    "wrist",
+    "ball_round",
+    "score_diff_before",
+    "shooter_score_before",
+    "aroundhead",
+    "backhand",
+    "opp_x_m",
+    "opp_y_m",
+    "opp_home_m",
+    "hit_to_opp_m",
+    "shooter_x_m",
+    "shooter_y_m",
+    "hit_x_m",
+    "hit_y_m",
+    "shooter_hit_dx",
+    "shooter_hit_dy",
+    "t_since_prev_s",
+    "t_hat_s",
+    "women",
+    "shooter_height",
+    "opp_height",
+    "height_diff",
+    "shooter_left",
+    "opp_left",
+    "flight_angle",
+    "d_m",
+    "d_over_15",
+    "d_over_25"
+  ],
+  "categorical_features": [
+    "prev_group"
+  ],
+  "kinds": [
+    "smash",
+    "wrist smash"
+  ],
+  "params": {
+    "max_depth": 5,
+    "learning_rate": 0.05,
+    "min_samples_leaf": 40,
+    "max_iter": 150,
+    "l2_regularization": 2.0
+  },
+  "training_counts": {
+    "smash": {
+      "strokes": 2278,
+      "direct_wins": 422,
+      "matches": 44
+    },
+    "wrist smash": {
+      "strokes": 1493,
+      "direct_wins": 128,
+      "matches": 44
+    }
+  },
+  "training_data_sha256": {
+    "smashes_clean.csv": "142c9eef2f550efc0112e665c22b95565051acd1d2009739ca7d0ad4055bb1e8",
+    "strokes_clean.csv": "abbeb8573cead58daa072bfba1229d47e3149b4a10cb55d8eaf2a144894cdbe2"
+  },
+  "player_attributes_sha256": "0bd4ad89f40c97720f84aa483f3958d05b82bddbbdba93fff5c99464c0e5cfbd",
+  "versions": {
+    "python": "3.9.6",
+    "scikit-learn": "1.6.1",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3"
+  }
+}

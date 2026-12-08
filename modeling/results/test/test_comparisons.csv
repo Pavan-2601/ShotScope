@@ -1,0 +1,6 @@
+first,second,delta_log_loss,lo,hi,clear
+M1 (frozen model),no features (training rate of that kind),-0.057772363320071685,-0.07214198072196377,-0.04415579645824788,True
+M1 (frozen model),M0 hit-time only,-0.05471277418665646,-0.06514264530724538,-0.04407310080279598,True
+M1 (frozen model),B1 landing zone only,-0.028034184472574247,-0.04489759706863974,-0.011413727472846795,True
+M1 (frozen model),B2 zone + coordinates + context,0.07370662267755174,0.05170768338065315,0.09518239148030763,True
+M2 + landing features (upper bound),M1 (frozen model),-0.12347584987046722,-0.14140871627105855,-0.10710563027850652,True

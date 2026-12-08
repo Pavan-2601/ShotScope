@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShotScope</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <h1>ShotScope</h1>
+      <p class="sub">Where does a badminton smash win the point, and how far did the opponent have to reach?</p>
+    </div>
+    <div id="globals" class="globals" aria-label="Settings that apply to every view"></div>
+    <nav id="tabs" class="tabs" aria-label="Views"></nav>
+  </header>
+  <main id="view" tabindex="-1"></main>
+  <footer>
+    <span class="chip"><i class="swatch solid"></i> 30 or more smashes: shown</span>
+    <span class="chip"><i class="swatch thin"></i> 10 to 29: thin evidence</span>
+    <span class="chip"><i class="swatch hollow"></i> under 10: hollow, count only, no rate</span>
+    <span class="chip">Every rate carries a 95% interval (Wilson). Retrospective analysis: it explains smashes given where they went.</span>
+  </footer>
+  <div id="tip" class="tip" role="tooltip"></div>
+  <script src="vendor/d3.v7.8.5.min.js"></script>
+  <script src="data/shotscope_data.js"></script>
+  <script src="core.js"></script>
+  <script src="views_explore.js"></script>
+  <script src="views_results.js"></script>
+  <script src="views_clusters.js"></script>
+  <script src="views_sim.js"></script>
+  <script src="views_overview.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

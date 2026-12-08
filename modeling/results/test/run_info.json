@@ -1,0 +1,8 @@
+{
+  "run_at": "2026-12-07 18:56:41",
+  "smoke": false,
+  "model_manifest": "2026-12-07 18:54:55",
+  "n_test_matches": 48,
+  "n_boot": 1000,
+  "seconds": 15
+}
