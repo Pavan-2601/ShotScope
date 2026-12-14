@@ -123,4 +123,33 @@ Details are in Phase 8 of `plan.md`. It is an optional extension; the main proje
 ## References
 
 - W.-Y. Wang, Y.-C. Huang, T.-U. Ik, W.-C. Peng. *ShuttleSet: A Human-Annotated Stroke-Level Singles Dataset for Badminton Tactical Analysis.* KDD 2023.
-- W.-Y. Wang, T.-F. Chan, H.-K. Yang, C.-C. Wang, Y.-C. Fan, W.-C. Peng. *Exploring the Long Short-Term Dependencies to Infer Shot Influence in Badminton Matches.* ICDM 2021; extended in ACM TIST 2022.
+- W.-Y. Wang, T.-F. Chan, H.-K. Yang, C.-C. Wang, Y.-C. Fan, W.-C. Peng. *Exploring the Long Short-Term Dependencies to Infer Shot Influence in Badminton Matches.* ICDM 2021; extended in ACM TIST 2022
+
+## Citing the data
+
+This project uses the ShuttleSet and ShuttleSet22 datasets (source: https://github.com/wywyWang/CoachAI-Projects). The dataset authors ask that you cite them if you use the data:
+
+```bibtex
+@article{ShuttleSet,
+  author    = {Wei{-}Yao Wang and
+               Yung{-}Chang Huang and
+               Tsi{-}Ui Ik and
+               Wen{-}Chih Peng},
+  title     = {ShuttleSet: A Human-Annotated Stroke-Level Singles Dataset for Badminton Tactical Analysis},
+  journal   = {CoRR},
+  volume    = {abs/2306.04948},
+  year      = {2023}
+}
+
+@article{ShuttleSet22,
+  author    = {Wei{-}Yao Wang and
+               Wei{-}Wei Du and
+               Wen{-}Chih Peng},
+  title     = {ShuttleSet22: Benchmarking Stroke Forecasting with Stroke-Level Badminton Dataset},
+  journal   = {CoRR},
+  volume    = {abs/2306.15664},
+  year      = {2023}
+}
+```
+
+The authors do not state a separate licence for the data files (the repository's code is MIT-licensed), so please check with them if you need terms beyond the citation request..
